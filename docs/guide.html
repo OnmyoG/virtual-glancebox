@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Virtual GlanceBox 2.0.1 · 手机连接指南</title>
+<style>
+:root{color-scheme:dark;--bg:#0e1110;--paper:#fffce6;--warm:#ffe0a8;--mint:#b2fa96;--pink:#ee86d0;--line:#353933;--muted:#bec0b7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding:1.5rem}
+body{margin:0;background:var(--bg);color:var(--paper);font-family:"Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;font-size:16px;line-height:1.8}
+main{max-width:1040px;padding:0 32px 48px;margin:auto}
+a{color:var(--mint);text-underline-offset:.25em}strong{color:var(--paper)}
+nav,footer{display:flex;gap:15px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+nav{min-height:84px;border-bottom:1px solid var(--line)}
+nav a{font-size:14px;text-decoration:none;margin-left:20px}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+.brand{font-weight:750;font-size:21px;letter-spacing:-.7px;display:flex;align-items:center;gap:12px}
+.mark{font:34px/1 sans-serif;color:var(--pink)}
+small{font:500 13px/1.6 system-ui;color:var(--muted);letter-spacing:.025em}
+.hero,.split{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:40px}
+.hero{padding:58px 0 54px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(34px,4.8vw,57px);font-weight:760;line-height:1.22;letter-spacing:-.05em;margin:10px 0 22px}
+h1 span{color:var(--warm)}h2{font-size:clamp(24px,3.4vw,34px);letter-spacing:-.04em;line-height:1.4;margin-bottom:18px}
+h3{font-size:20px;line-height:1.5;margin-bottom:10px}
+p,li,figcaption,details{color:var(--muted);text-wrap:pretty}
+p+p,li+li{margin-top:10px}
+ol,ul{padding-left:1.5em;margin:0}
+li{padding-left:5px}li::marker{color:var(--warm);font-weight:700}
+em{font-style:normal;color:var(--mint)}
+figure{margin:0}
+img,video{display:block;max-width:100%;height:auto;border-radius:18px}
+.hero figure{max-width:362px;justify-self:center}
+figcaption{font-size:13px;text-align:center;margin-top:10px}
+section{padding:38px 0;border-top:1px solid var(--line)}
+.kicker{color:var(--mint);font-weight:650;letter-spacing:.08em;font-size:14px;margin-bottom:9px}
+code{font-family:Consolas,monospace;font-size:.98em;color:var(--warm);overflow-wrap:anywhere}
+.hint{border-left:3px solid var(--pink);background:#211b21;border-radius:0 12px 12px 0;padding:16px 20px;color:#f5ddee;margin-top:24px}
+.connections{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.connections article{padding:24px 26px;border-radius:20px;background:#1b1f1c}
+.connections article:nth-child(2){background:#1b1d25}
+.connections h3{color:var(--mint)}.connections article:nth-child(2) h3{color:#a8daff}
+.split{margin-top:26px;grid-template-columns:1fr 1.06fr;gap:30px}
+.wide{width:min(740px,100%);margin:22px auto 0}
+details{border-bottom:1px solid var(--line);padding:15px 0}
+summary{cursor:pointer;font-weight:650;color:var(--paper)}
+details p{padding:12px 0 0}
+footer{padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:720px){main{padding:0 20px 36px}nav{padding:18px 0;gap:10px}nav a{margin:0 16px 0 0}.hero,.split,.connections{grid-template-columns:1fr;gap:22px}.hero{padding:32px 0}.hero figure{width:min(83%,318px)}section{padding:28px 0}.connections article{padding:20px}.split{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body><main>
+<nav aria-label="页面导航"><div class="brand"><span class="mark" aria-hidden="true">✳</span>Agent 小屏 <small>2.0.1</small></div>
+<div><a href="#connect">连接</a><a href="#control">切换画面</a><a href="#themes">主题</a><a href="#help">常见问题</a></div></nav>
+<header class="hero">
+<div>
+<div class="kicker">WINDOWS × ANDROID</div>
+<h1>在 Glance 选画面<br><span>在手机看进度</span></h1>
+<ol>
+<li>电脑打开原来的 <strong>Glance</strong>，再双击本说明旁的 <code>AgentScreen.exe</code>。如提示旧版正在运行，选「是」。</li>
+<li>把 <code>AgentScreen.apk</code> 传到手机并安装。已装本项目签名版 1.0.1 或 2.0.0 的手机可以直接覆盖安装。</li>
+<li>手机和电脑连上同一 Wi-Fi，打开 App 扫描 Agent 小屏窗口的二维码。连接后点<strong>「添加到桌面」</strong>。</li>
+</ol>
+</div>
+<figure><video src="widget-demo.mp4" controls muted playsinline loop preload="metadata" aria-label="安卓桌面切换主题的实际录屏"></video><figcaption>安卓 15 桌面实录 · 32 秒 · 示例任务</figcaption></figure>
+</header>
+<section id="connect">
+<div class="kicker">01　连接</div><h2>优先用 Wi-Fi，设备不能互访时用蓝牙</h2>
+<div class="connections">
+<article><h3>Wi-Fi</h3><ol>
+<li>手机和电脑接入能互访的局域网，电脑也可用网线。</li>
+<li>电脑自动选择网卡并生成二维码，无需填写 IP。新手机点「扫码配对」，已配对的手机点「设置 → 重新扫码配对」。</li>
+<li>手机 IP 变化时自动适配。电脑换了 IP 时，扫描更新后的二维码即可。若二维码已隐藏，点击「显示二维码」。</li>
+</ol></article>
+<article><h3>蓝牙</h3><ol>
+<li>在 Windows 和安卓的系统蓝牙设置里把手机与电脑配对一次。</li>
+<li>在 <strong>AgentScreen.exe</strong> 点「开启蓝牙」。在手机 App 里重新扫码，双通道二维码会先尝试 Wi-Fi。</li>
+<li>Wi-Fi 连接失败时点<strong>「改用蓝牙」</strong>，按提示允许「附近设备」。已连上时可在「设置 → 连接方式」选「仅蓝牙」或「Wi-Fi 优先，失败时用蓝牙」。</li>
+</ol></article></div>
+<p style="margin-top:18px">双通道扫码后，可以在 App 的「设置 → 连接方式」切换。蓝牙连接期间，自动模式会约每分钟再试一次 Wi-Fi。二维码只含蓝牙地址时，先让电脑连上局域网，再扫码加入 Wi-Fi。</p>
+</section>
+<section id="control"><div class="kicker">02　控制</div><h2>在电脑上展开「手机小组件」</h2>
+<div class="split"><div><ol>
+<li>在 Glance 进入<strong>「我的小屏 → 手机小组件」</strong>。若没有这一项，先在 AgentScreen 窗口点击「添加到 Glance」。</li>
+<li>分别点击「工作画面」和「待机画面」中的主题。也可在 Glance 开启轮播，按需要选择顺序和时间。</li>
+<li>想先看待机效果，可以临时关掉「在小屏上显示 Agent」。重新打开后恢复任务显示。</li>
+</ol></div>
+<figure><img src="windows-link.png" width="764" height="596" alt="Agent 小屏窗口的左下方显示当前工作和待机主题，右下方为蓝牙开关"><figcaption>电脑端示例 · 左下角查看主题，右上角看实际连接</figcaption></figure></div>
+<p class="hint"><strong>Glance 里显示「离线」也能换主题。</strong> 这里的手机是一份独立的软件显示配置。Glance 检查的是硬件是否在线，Agent 小屏负责与手机通信。请以 Agent 小屏右上角的「Wi-Fi 在线」或「蓝牙在线」为准。无需给手机刷固件、重置硬件或使用「配对另一块小屏」。</p>
+</section>
+<section id="themes"><div class="kicker">03　主题</div><h2>10 个工作主题，10 个待机主题</h2>
+<p>桌面端选择主题，安卓本地绘制。实体屏和手机可以各选各的画面。默认工作主题为萤火虫，待机为鱼缸。花园和鱼缸的数量取决于 Glance 统计的当日完成数。额度和电量依赖电脑能提供对应数据。</p>
+<figure style="margin-top:24px"><a href="themes.png"><img src="themes.png" alt="20 个工作与待机主题的安卓渲染预览，点击可放大" width="1338" height="1980" loading="lazy"></a><figcaption>点击查看大图 · 示例任务和数值 · 画面由 Android 绘制，动画细节与实体屏有差异</figcaption></figure>
+<figure class="wide"><img src="widget-wide.png" width="1064" height="564" alt="拉宽后的桌面组件，左边为浮标，右边显示三个会话，其中一项等待批准" loading="lazy"><figcaption>长按小组件后拖宽，可同时显示多个会话。轻触 App 内的小屏可进入常亮模式。</figcaption></figure>
+</section>
+<section id="help"><div class="kicker">04　常见问题</div><h2>状态与连接</h2>
+<details><summary>摄像头读不到配对码</summary><p>让二维码和四周的白边完整进入取景框，稍微调整手机距离。也可以在电脑端点「复制配对串」，通过可信方式传到自己的手机，再在 App 里点「粘贴配对串」。用完后清除含有配对串的剪贴板记录。</p></details>
+<details><summary>电脑显示 Glance 离线，或手机没有更新</summary><p>确认 Glance 和 AgentScreen 都在运行。最小化电脑配套程序可以继续同步，关掉窗口会停止。新配置需要等 Glance 刷新，必要时重新打开「我的小屏」。在 App 点「恢复同步」，并检查系统对后台运行的限制。电脑暂停、休眠或手机强制停止 App 都会影响更新。</p></details>
+<details><summary>公司 Wi-Fi 连得上网，扫码却超时</summary><p>同一个网络名并不保证设备可以直接互访。可以用系统蓝牙配对后按上面的步骤连接，或让电脑连接手机热点后重新扫码。不需要关闭防火墙，也无需把端口暴露到公网。</p></details>
+<details><summary>蓝牙无法连接</summary><p>需要电脑和手机支持经典蓝牙 RFCOMM。先在系统设置中确认已配对，再点 AgentScreen 的蓝牙开关。使用新二维码，安卓 12 或更高版本还需要允许附近设备。Glance 里原有的蓝牙按钮是为实体屏准备的。</p></details>
+<details><summary>桌面没有动画，或动画播放较慢</summary><p>主题会通过桌面支持的轮播控件播放短循环。系统桌面、息屏和省电模式可能暂停动画。App 内展示更流畅，也可在「设置 → 关闭桌面动画」保留静态小组件。</p></details>
+<details><summary>怎样改回跟随实体屏</summary><p>在 AgentScreen 窗口点左下角的主题名称，选择「从 Glance 移除手机小组件」。它只移除手机的独立显示设置。之后会跟随第一块 Glance 屏的主题，无实体屏时用默认画面。</p></details>
+<details><summary>哪些内容会到手机</summary><p>发送会话状态、任务标题和必要的短摘要，以及当前画面需要的系统指标。电脑端开启隐私模式可隐藏项目、标题和原因。请勿分享二维码或配对串。重置配对会撤销全部旧手机的访问。任务批准、回答问题仍在电脑完成。</p></details>
+</section>
+<footer><small>Agent 小屏 2.0.1　·　非官方客户端　·　已验证 Glance Windows 0.4.0　·　Android 8.0+　·　<a href="../LICENSE">MIT 许可</a></small><a href="#connect">返回连接步骤 ↑</a></footer>
+</main></body></html>

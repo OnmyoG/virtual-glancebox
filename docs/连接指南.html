@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; style-src 'unsafe-inline'">
+<title>Agent 小屏 · 手机连接指南</title>
+<style>
+*{box-sizing:border-box}html{background:#111210;color:#f7f5e9;font:16px/1.75 "Segoe UI","Microsoft YaHei",sans-serif}
+body{max-width:1070px;margin:auto;padding:0 clamp(18px,5vw,65px) 50px}header,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;padding:24px 0;font-size:14px}
+header{border-bottom:1px solid #383932}header a,footer a{color:#ffe0a8;text-underline-offset:5px}header strong{display:flex;align-items:center;gap:11px;font-size:21px}
+header svg{color:#eb7bce}h1{font-weight:750;font-size:clamp(32px,5vw,52px);letter-spacing:-.04em;line-height:1.2;margin:46px 0 18px}
+h2{font-size:clamp(22px,3vw,29px);line-height:1.4;margin:0 0 14px;letter-spacing:-.02em}p,figure{margin:0}p,li,figcaption,footer{color:#c4c5ba}
+b{color:#ffe0a8}em{font-style:normal;color:#abff84}section{padding:36px 0;border-bottom:1px solid #383932}
+.route{margin:28px 0 4px;display:grid;align-items:center;text-align:center;grid-template-columns:1fr auto 1fr;gap:14px}
+.route p{padding:20px 6px;background:#222320;border-radius:20px}.route span{color:#abff84;font-weight:700;font-size:14px}
+.route b{display:block;font-size:19px}.route small{display:block;line-height:1;font-size:28px}
+.row{display:grid;grid-template-columns:10fr 11fr;gap:clamp(22px,4vw,44px);align-items:center}
+figure img{width:100%;display:block;border-radius:18px}figcaption{font-size:14px;margin-top:12px;line-height:1.6}
+.step{display:block;color:#eb7bce;font-size:14px;letter-spacing:.1em;font-weight:700;margin:0 0 9px}p+p{margin-top:14px}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:22px 0 0}.phones img{outline:1px solid #383932;border-radius:23px}
+.phones b{display:block;font-size:16px;margin-bottom:4px}.note{display:block;margin-top:18px;font-size:14px;color:#b6b7ab}
+summary{padding:12px 0;cursor:pointer;color:#ffe0a8;font-weight:600}details+details{border-top:1px solid #30312e}details p{padding:0 0 16px}
+details img{display:block;width:min(100%,290px);margin:0 auto 20px;border-radius:22px}
+@media(max-width:720px){.row{grid-template-columns:1fr}.route{grid-template-columns:1fr;gap:8px}.route p{padding:12px}.route small{display:inline-block;transform:rotate(90deg);vertical-align:middle;margin-left:8px}.phones{gap:25px;grid-template-columns:1fr}.phones figure{width:min(100%,298px);margin:auto}.phones figcaption{font-size:16px}section{padding:28px 0}h1{margin-top:30px}}
+@media print{html{background:white;color:black;font-size:12px}p,figcaption,b,em,footer,summary,.note,.step,.route span{color:#222}.route p{background:#eee}section,figure{break-inside:avoid}details>*{display:block}header a,footer a{display:none}}
+</style>
+</head>
+<body>
+<header id="top"><strong><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3V29M3 16H29M7 7L25 25M7 25L25 7" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg>Agent 小屏</strong><a href="#help">连不上？查看排查方法</a></header>
+<main>
+<p>这是 1.0.1 旧版说明。使用蓝牙或电脑主题控制请查看 <a href="guide.html">2.0 使用说明</a>。</p>
+<h1>同一个 Wi-Fi，扫码就能看。</h1>
+<p>把安卓手机和电脑接到同一个可信局域网，电脑插同一路由器的网线也行。两台设备需要能互相访问。手机只用移动数据时，默认连不到家里的电脑。</p>
+<div class="route" aria-label="电脑上的 Glance 通过配套程序经局域网将状态发给手机">
+<p><b>Windows 电脑</b>Glance ＋ AgentScreen.exe</p>
+<span>局域网加密传输<small aria-hidden="true">⟶</small></span>
+<p><b>安卓手机</b>主屏小组件或 App</p>
+</div>
+<section class="row">
+<div><span class="step">01　电脑端</span><h2>打开 Glance 和配套程序</h2>
+<p>打开原来使用的 Glance，再双击 dist 文件夹里的 <b>AgentScreen.exe</b>。看到 <em>● Glance 在线</em> 就可以配对，无需连接实体屏幕。</p>
+<p>电脑接了多个网络时，点地址框，选择手机能访问的 WLAN 或以太网地址。</p>
+<p>接通后，可把配套程序<b>最小化到托盘</b>。关闭窗口会停止同步。</p></div>
+<figure><img src="windows.png" alt="Windows 配对窗口，右上角显示 Glance 在线，地址框可选择电脑网卡"><figcaption>演示图中的二维码无效。请扫描自己电脑当前显示的二维码，并妥善保管配对串。</figcaption></figure>
+</section>
+<section>
+<span class="step">02　手机端</span><h2>安装 APK，扫码配对</h2>
+<p>只需把 <b>AgentScreen.apk</b> 传到手机，比如用 USB 文件传输。在手机文件管理器中打开 APK，按系统提示安装。支持 Android 8.0 及以上。</p>
+<p>打开「Agent 小屏」，点<b>「扫码配对」</b>，允许使用相机，对准电脑上的配对码。手机会核对电脑身份并获取状态。相机不可用时，电脑点「复制配对串」，手机点「粘贴配对串」。请只在自己的设备之间私下传递。</p>
+<span class="note">配对前可轻触小屏切换示例。配对成功后，手机会显示电脑上 Glance 已识别的会话。未运行任务时，小屏稍后会转为时钟。</span>
+</section>
+<section>
+<span class="step">03　主屏与 APP</span><h2>选择你喜欢的显示方式</h2>
+<p>手机点<b>「添加到桌面」</b>，按系统提示确认。如果没有弹窗，长按手机主屏空白处，打开「小组件」或「小工具」，把「Agent 小屏」拖到主屏。只想在 App 里看，跳过这一步就行。</p>
+<div class="phones">
+<figure><img src="widget.png" alt="安卓主屏上的方形小组件，显示 Codex 进行中"><figcaption><b>方形小组件</b>默认 2×2 格。多会话约每 14 秒轮换，点大字区右上角的圆点可手动切换。点其他区域打开 App。</figcaption></figure>
+<figure><img src="wide.png" alt="拉宽后在右侧显示多个会话"><figcaption><b>宽屏小组件</b>长按后拖宽边框，右侧会出现会话列表。实际格数和可选尺寸取决于手机桌面。</figcaption></figure>
+<figure><img src="phone.png" alt="App 内的状态大字、任务计数和会话摘要"><figcaption><b>App 内查看</b>点一个会话看步骤和摘要。点上方方屏进入常亮展示，再点一次退出。常亮时耗电会增加。</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>什么时候需要回电脑？</h2>
+<p>「your turn.」表示等待批准，「over to you.」表示有问题要回答，「check in.」表示需要检查异常。可在手机设置里打开任务提醒。手机只读显示状态，批准和回复都在电脑完成。</p>
+<figure style="margin-top:22px"><img src="states.png" alt="六个状态示例，依次为进行中、等待批准、提问、异常、已完成、长时间无消息"><figcaption>上排依次为进行中、等待批准、提问。下排依次为异常、完成、长时间无新消息。截图使用示例任务。</figcaption></figure>
+</section>
+<section id="help">
+<h2>连接排查</h2>
+<details><summary>手机与电脑在同一个 Wi-Fi 里，地址却分属不同子网</summary><p>两端请升级至 1.0.1，手机可以覆盖安装。电脑地址框中优先选择真实的 WLAN。部分单位的无线网络会使用常规私网范围以外的地址。若电脑和手机的 IPv4 前两段相同且子网间可以互访，请先退出电脑配套程序，在它的目录下打开 PowerShell，输入 <b>.\AgentScreen.exe --bind 电脑IPv4 --phone 手机IPv4</b>，把两个地址换成实际值后运行。手机扫新码即可。手机地址变化后需要重新指定。若网络禁止设备互访，可让电脑连接手机的个人热点，再选择新的 WLAN 地址进行配对。</p></details>
+<details open><summary>连着同一个 Wi-Fi，扫码还是连接失败</summary><p>确认电脑配套程序选中了手机能访问的网卡。访客 Wi-Fi 和开启了客户端隔离的网络可能禁止设备互访。检查 Windows 防火墙是否允许 AgentScreen.exe 在可信的专用网络接收入站连接，默认端口为 TCP 58768。请保留防火墙，不要把端口映射到公网。</p></details>
+<details><summary>电脑能连接，但手机没有任务</summary><p>先确认电脑上的 Glance 已接入对应 Agent，且未暂停同步。若显示「Glance 离线」，打开 Glance 并检查本地服务。没有会话时会显示「all quiet.」，约 20 秒后进入时钟。可以在电脑上发起一个短任务，观察手机是否变为「on it.」。</p></details>
+<details><summary>小组件没有出现</summary><p>确认已在系统弹窗里同意添加，当前主屏有足够空位。部分系统需要手动从小组件列表添加。</p><img src="pin.png" alt="Android 系统添加小组件确认弹窗"></details>
+<details><summary>显示 link lost. 或重启后没有刷新</summary><p>先检查电脑是否休眠，Glance 和配套程序是否都在运行。网络短暂中断后手机会自动重试。电脑地址改变或重置过配对时，在手机「设置」里重新扫码。重启手机或系统清理后台后，请打开 App，确认同步已启动。省电限制也可能延迟更新。</p></details>
+<details><summary>怎样隐藏项目和任务内容？</summary><p>在电脑配套程序里打开「隐私模式」，之后项目名、标题和原因不再传给手机。手机设置里的「隐藏小屏标题和原因」用于简化小屏和提醒，App 内列表仍能查看已接收的文字。若配对信息外泄，请在电脑端点「重置配对」，所有已配对的手机都需要重新扫码。</p></details>
+</section>
+</main>
+<footer><span>Agent 小屏 1.0.1　·　独立配套工具　·　Windows x64 / Android 8.0+</span><a href="#top">返回顶部 ↑</a></footer>
+</body>
+</html>

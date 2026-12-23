@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Agent 小屏</string>
+    <string name="widget_info">跟随 Glance 切换工作和待机画面，拖宽可查看多个会话。</string>
+    <string name="next">切到下个会话</string>
+    <string name="demo">"效果预览　  ·　  %1$s　  ›"</string>
+    <string name="counts">"%1$d  进行中　　%2$d  需要你　　%3$d  已完成"</string>
+    <string name="wrong_qr">请扫描 Agent 小屏的配对码</string>
+    <color name="icon_bg">#101010</color>
+    <style name="DialogTheme" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog</item>
+        <item name="android:colorAccent">#FFE0A8</item>
+        <item name="android:textColorPrimary">#FFF9EF</item>
+        <item name="android:textColorSecondary">#C3C2B7</item>
+    </style>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:alertDialogTheme">@style/DialogTheme</item>
+        <item name="android:colorAccent">#FFE0A8</item>
+        <item name="android:windowBackground">#101110</item>
+        <item name="android:navigationBarColor">#101110</item>
+        <item name="android:statusBarColor">#101110</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

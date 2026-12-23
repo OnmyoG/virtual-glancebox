@@ -1,0 +1,5 @@
+*.syso
+*.exe
+*.test
+*.out
+*.dat

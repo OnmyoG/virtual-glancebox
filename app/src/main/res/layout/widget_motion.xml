@@ -1,0 +1,24 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ViewFlipper android:id="@+id/face" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:autoStart="true" android:flipInterval="480">
+        <ImageView android:id="@+id/frame0" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+        <ImageView android:id="@+id/frame1" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+        <ImageView android:id="@+id/frame2" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+        <ImageView android:id="@+id/frame3" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+        <ImageView android:id="@+id/frame4" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+        <ImageView android:id="@+id/frame5" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+        <ImageView android:id="@+id/frame6" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+        <ImageView android:id="@+id/frame7" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+    </ViewFlipper>
+    <TextView android:id="@+id/next" android:layout_width="48dp" android:layout_height="48dp"
+        android:layout_gravity="top|end" android:contentDescription="@string/next" android:visibility="gone"/>
+</FrameLayout>

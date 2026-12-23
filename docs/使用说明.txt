@@ -1,6 +1,6 @@
 Agent 小屏 1.0.1  ·  旧版使用说明
 
-使用 2.0 的 Wi-Fi、蓝牙和主题控制时，请改看 guide.html。
+使用 Virtual GlanceBox 1.0 的 Wi-Fi、蓝牙和主题控制时，请改看 guide.html。
 
 手机可以单独打开 App 查看，也能在安卓主屏上放一个可缩放的小组件。无需实体 Glance Box 或手表。
 

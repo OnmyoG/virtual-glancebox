@@ -66,8 +66,8 @@ func main() {
 	check(err)
 	check(resources.SetIcon(winres.ID(1), appIcon))
 	info := version.Info{}
-	info.SetFileVersion("2.0.1.0")
-	info.SetProductVersion("2.0.1.0")
+	info.SetFileVersion("1.0.0.0")
+	info.SetProductVersion("1.0.0.0")
 	check(info.Set(0x804, version.ProductName, "Agent 小屏"))
 	check(info.Set(0x804, version.FileDescription, "Agent 小屏 · Glance 手机小组件"))
 	check(info.Set(0x804, version.OriginalFilename, "AgentScreen.exe"))

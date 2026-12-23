@@ -1,6 +1,6 @@
 # Virtual GlanceBox
 
-**Unofficial Android companion for Glance Box 1 · Agent 小屏 2.0.1**
+**Unofficial Android companion for Glance Box 1 · Agent 小屏 1.0**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
@@ -26,8 +26,8 @@
 
 ## 开始使用
 
-1. 在 Windows x64 上启动原来的 Glance，打开 `release/AgentScreen.exe`。若提示正在运行旧版，选「是」可保留配对并切到 2.0。最小化后继续在托盘同步，关闭窗口将停止服务。
-2. 在 Android 8.0 或更高版本上安装 `release/AgentScreen.apk`。本项目同一签名的 1.0.1 或 2.0.0 可直接覆盖安装。手机和电脑接入同一 Wi-Fi，在 App 点「扫码配对」扫描电脑上的二维码。已配对时可在「设置 → 重新扫码配对」扫描。无需填写 IP。
+1. 在 Windows x64 上启动原来的 Glance，打开 `release/AgentScreen.exe`。若提示正在运行旧版，选「是」可保留配对并启动当前版本。最小化后继续在托盘同步，关闭窗口将停止服务。
+2. 在 Android 8.0 或更高版本上安装 `release/AgentScreen.apk`。本项目同一签名的历史测试版可直接覆盖安装。手机和电脑接入同一 Wi-Fi，在 App 点「扫码配对」扫描电脑上的二维码。已配对时可在「设置 → 重新扫码配对」扫描。无需填写 IP。
 3. 在 App 点「添加到桌面」，或从系统小组件列表拖出「Agent 小屏」。长按拉宽可同时显示多个任务，点击 App 中的画面可常亮显示。需要批准或回答问题时，回到电脑操作。
 4. 在 Glance 的「我的小屏」中展开「手机小组件」，选工作画面、待机画面和轮播。首次使用若列表里没有它，在 AgentScreen 左下角点「添加到 Glance」，然后重新进入「我的小屏」。
 
@@ -68,7 +68,7 @@
 .\tools\Package.ps1
 ```
 
-本机可以先执行 `. .\.local\env.ps1`，再用 `gradle.bat --offline` 代替 `.\gradlew.bat`。发布目录是 `release/`，无需解压。`dist/` 留存 1.0.1。Windows 程序未使用商业代码签名。Android 发布签名默认保存在 `%LOCALAPPDATA%\AgentScreenBuild\signing`，口令使用当前 Windows 用户的 DPAPI 保护。后续升级请沿用同一密钥。不要随安装包分发签名材料。
+本机可以先执行 `. .\.local\env.ps1`，再用 `gradle.bat --offline` 代替 `.\gradlew.bat`。发布目录是 `release/`，无需解压。`dist/` 留存历史测试版。Windows 程序未使用商业代码签名。Android 发布签名默认保存在 `%LOCALAPPDATA%\AgentScreenBuild\signing`，口令使用当前 Windows 用户的 DPAPI 保护。后续升级请沿用同一密钥。不要随安装包分发签名材料。
 
 ### 可选设备测试
 

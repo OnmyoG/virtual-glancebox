@@ -285,7 +285,7 @@ func runWindow(cfg options) {
 		return h
 	}
 	if h := oldWindow(); h != 0 {
-		if message(0, "旧版 Agent 小屏正在运行。退出旧版并启动 2.0？\n\n已保存的配对会保留，不会关闭 Glance。", 0x24) != 6 {
+		if message(0, "旧版 Agent 小屏正在运行。退出旧版并启动 Virtual GlanceBox？\n\n已保存的配对会保留，不会关闭 Glance。", 0x24) != 6 {
 			return
 		}
 		user.NewProc("PostMessageW").Call(h, 0x10, 0, 0) // WM_CLOSE, a normal application exit
